@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: SPRING_DATA_MONGODB_EXAMPLE
+  mongodb:
+    uri: mongodb://localhost/test
+server:
+  port: 0
